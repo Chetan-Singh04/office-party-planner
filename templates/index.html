@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block content %}
+    
+<!-- INVENTORY CARD -->
+<div class="card">
+    <h2>📦 Inventory Items</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Quantity</th>
+            </tr>
+        </thead>
+
+        <tbody id="inventory-table">
+            <!-- Loaded from app.js -->
+        </tbody>
+    </table>
+
+    <h3>Add New Inventory</h3>
+
+    <input id="inv-item" placeholder="Item name">
+    <input id="inv-qty" placeholder="Quantity" type="number">
+
+    <button onclick="addInventory()">Add Inventory</button>
+</div>
+
+<!-- ORDERS CARD -->
+<div class="card">
+    <h2>🛒 Vendor Orders</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Order Item</th>
+                <th>Vendor</th>
+            </tr>
+        </thead>
+
+        <tbody id="orders-table">
+            <!-- Loaded from app.js -->
+        </tbody>
+    </table>
+
+    <h3>Add New Order</h3>
+
+    <input id="order-item" placeholder="Order item">
+    <input id="order-vendor" placeholder="Vendor name">
+
+    <button onclick="addOrder()">Add Order</button>
+</div>
+
+{% endblock %}

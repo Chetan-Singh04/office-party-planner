@@ -1,0 +1,141 @@
+/* ===========================
+   GLOBAL PAGE BACKGROUND
+   =========================== */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+
+    /* FULLSCREEN BACKGROUND IMAGE */
+    background: url("/static/bg.png") no-repeat center center fixed;
+    background-size: cover;
+
+    /* Smooth overlay for readability */
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+
+/* ===========================
+   HEADER
+   =========================== */
+header {
+    text-align: center;
+    padding: 25px;
+    color: #fff;
+    font-size: 32px;
+    font-weight: 600;
+
+    text-shadow: 0 0 12px #00eaff,
+                 0 0 22px #00eaff;
+}
+
+
+/* ===========================
+   MAIN CONTAINER
+   =========================== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding-bottom: 40px;
+}
+
+
+/* ===========================
+   NEON GLASS CARD
+   =========================== */
+.card {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 25px;
+    border-radius: 16px;
+    margin: 25px 0;
+
+    border: 1px solid #00eaff80;
+    box-shadow: 0 0 12px #00f7ff80,
+                0 0 25px #00f7ff40;
+
+    animation: fadeIn 1s ease-in-out;
+    color: white;
+}
+
+.card h2 {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+
+/* ===========================
+   TABLE DESIGN
+   =========================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    color: #fff;
+}
+
+th {
+    background: rgba(0, 255, 255, 0.2);
+}
+
+tr {
+    background: rgba(0, 0, 0, 0.4);
+    transition: 0.3s;
+}
+
+tr:hover {
+    background: rgba(0, 255, 255, 0.15);
+}
+
+
+/* ===========================
+   INPUT FIELDS
+   =========================== */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid #00eaff;
+    color: white;
+    border-radius: 8px;
+}
+
+
+/* ===========================
+   BUTTON
+   =========================== */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #00eaff;
+    border: none;
+    color: #000;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+
+    box-shadow: 0 0 10px #00eaff,
+                0 0 20px #00eaff90;
+}
+
+button:hover {
+    background: #00fff7;
+}
+
+
+/* ===========================
+   FADE-IN ANIMATION
+   =========================== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
